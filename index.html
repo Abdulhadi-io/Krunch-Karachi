@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krunch-Karachi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="shortcut icon" href="assets/Krunch-Karachi.png" type="image/x-icon">
+</head>
+<body>
+
+    <div class="header">
+        <img src="assets/Krunch-Karachi-with-remove-background.png" alt="KK">
+        <h1>🌶️ Krunch Karachi 🍿</h1>
+        <p>Fresh and Kurkure Snacks – Direct on your home!</p>
+    </div>
+
+    <div class="main-layout">
+        
+        <div class="products-section">
+            <h2>Our Tasty Items</h2>
+            <div class="product-container">
+                
+                <div class="product-card">
+                    <h3>Special Mix Nimco</h3>
+                    <select id="select-Special-Mix-Nimco" onchange="updatePrice('Special-Mix-Nimco', 150, 280)">
+        <option value="250">250g - Rs. 150</option>
+        <option value="500">500g - Rs. 280</option>
+    </select>
+                    <p class="price">Rs. 150</p>
+                    <button class="btn" onclick="addToCart('Special Mix Nimco', 150)">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <h3>Spicy Potato Chips</h3>
+                    <select id="select-Special-Mix-Nimco" onchange="updatePrice('Special-Mix-Nimco', 150, 280)">
+        <option value="250">250g - Rs. 150</option>
+        <option value="500">500g - Rs. 280</option>
+    </select>
+                    <p class="price">Rs. 120</p>
+                    <button class="btn" onclick="addToCart('Spicy Potato Chips', 120)">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <h3>Salted Peanut (Moong Phali)</h3>
+                    <select id="select-Special-Mix-Nimco" onchange="updatePrice('Special-Mix-Nimco', 150, 280)">
+        <option value="250">250g - Rs. 150</option>
+        <option value="500">500g - Rs. 280</option>
+    </select>
+                    <p class="price">Rs. 100</p>
+                    <button class="btn" onclick="addToCart('Salted Peanut', 100)">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <h3>Daal Mooth Premium</h3>
+                    <p class="price">Rs. 160</p>
+                    <select id="select-Special-Mix-Nimco" onchange="updatePrice('Special-Mix-Nimco', 150, 280)">
+        <option value="250">250g - Rs. 150</option>
+        <option value="500">500g - Rs. 280</option>
+    </select>
+                    <button class="btn" onclick="addToCart('Daal Mooth Premium', 160)">Add to Cart</button>
+                </div>
+
+<div class="product-card">
+    <h3>Mix Nimco (Family Pack)</h3>
+    <select id="select-Special-Mix-Nimco" onchange="updatePrice('Special-Mix-Nimco', 150, 280)">
+        <option value="250">250g - Rs. 150</option>
+        <option value="500">500g - Rs. 280</option>
+    </select>
+    <p class="price">Rs. 250</p>
+    <button class="btn" onclick="addToCart('Mix Nimco Family Pack', 250)">Add to Cart</button>
+</div>
+
+<div class="product-card">
+    <h3>Masala Chips</h3>
+    <select id="select-Special-Mix-Nimco" onchange="updatePrice('Special-Mix-Nimco', 150, 280)">
+        <option value="250">250g - Rs. 150</option>
+        <option value="500">500g - Rs. 280</option>
+    </select>
+    <p class="price">Rs. 130</p>
+    <button class="btn" onclick="addToCart('Masala Chips', 130)">Add to Cart</button>
+</div>
+
+<div class="product-card">
+    <h3>Salted Kaju (Cashew)</h3>
+    <select id="select-Special-Mix-Nimco" onchange="updatePrice('Special-Mix-Nimco', 150, 280)">
+        <option value="250">250g - Rs. 150</option>
+        <option value="500">500g - Rs. 280</option>
+    </select>
+    <p class="price">Rs. 450</p>
+    <button class="btn" onclick="addToCart('Salted Kaju', 450)">Add to Cart</button>
+</div>
+
+<div class="product-card">
+    <h3>Roasted Chana</h3>
+    <select id="select-Special-Mix-Nimco" onchange="updatePrice('Special-Mix-Nimco', 150, 280)">
+        <option value="250">250g - Rs. 150</option>
+        <option value="500">500g - Rs. 280</option>
+    </select>
+    <p class="price">Rs. 90</p>
+    <button class="btn" onclick="addToCart('Roasted Chana', 90)">Add to Cart</button>
+</div>
+
+<div class="product-card">
+    <h3>Sev Puri (Nimco)</h3>
+    <p class="price">Rs. 110</p>
+    <button class="btn" onclick="addToCart('Sev Puri', 110)">Add to Cart</button>
+</div>
+
+<div class="product-card">
+    <h3>Pista (Pistachio)</h3>
+    <p class="price">Rs. 500</p>
+    <button class="btn" onclick="addToCart('Pista', 500)">Add to Cart</button>
+</div>
+
+<div class="product-card">
+    <img src="assets/Krunch-Karachi-with-remove-background.png" alt="Special Mix Nimco" style="width:100%; border-radius: 8px;">
+    
+    <h3>Special Mix Nimco</h3>
+    <p class="price">Rs. 150</p>
+    <button class="btn" onclick="addToCart('Special Mix Nimco', 150)">Add to Cart</button>
+</div>
+
+            </div>
+        </div>
+
+        <div class="cart-section">
+            <h2>Your Cart 🛒</h2>
+            
+            <div id="cart-items">
+                <p style="color: #888;">Your Cart is Empty</p>
+            </div>
+
+            <div class="total-box">
+                <h3>Total Bill: Rs. <span id="total-price">0</span></h3>
+            </div>
+
+            <hr>
+
+            <h3>Delivery Details 🚚</h3>
+            <form id="checkout-form" onsubmit="sendOrder(event)">
+                <input type="text" id="customer-name" placeholder="Your Name" required>
+                <input type="tel" id="customer-phone" placeholder="WhatsApp Number (e.g. 03001234567)" required>
+                <textarea id="customer-address" placeholder="Full Delivery Address" rows="3" required></textarea>
+                <button type="submit" class="btn checkout-btn">Send Message on WhatsApp 🚀</button>
+            </form>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
